@@ -1,0 +1,113 @@
+{
+  "version": 2,
+  "flakes": [
+    {
+      "exact": true,
+      "from": {
+        "type": "indirect",
+        "id": "infra"
+      },
+      "to": {
+        "type": "github",
+        "owner": "darkmatter",
+        "repo": "infra"
+      }
+    },
+    {
+      "exact": true,
+      "from": {
+        "type": "indirect",
+        "id": "tools"
+      },
+      "to": {
+        "type": "github",
+        "owner": "darkmatter",
+        "repo": "tools"
+      }
+    },
+    {
+      "exact": true,
+      "from": {
+        "type": "indirect",
+        "id": "skills"
+      },
+      "to": {
+        "type": "github",
+        "owner": "darkmatter",
+        "repo": "skills"
+      }
+    },
+    {
+      "exact": true,
+      "from": {
+        "type": "indirect",
+        "id": "hermes"
+      },
+      "to": {
+        "type": "github",
+        "owner": "darkmatter",
+        "repo": "hermes"
+      }
+    },
+    {
+      "exact": true,
+      "from": {
+        "type": "indirect",
+        "id": "himitsu"
+      },
+      "to": {
+        "type": "github",
+        "owner": "darkmatter",
+        "repo": "himitsu"
+      }
+    },
+    {
+      "exact": true,
+      "from": {
+        "type": "indirect",
+        "id": "platform"
+      },
+      "to": {
+        "type": "github",
+        "owner": "darkmatter",
+        "repo": "platform"
+      }
+    },
+    {
+      "exact": true,
+      "from": {
+        "type": "indirect",
+        "id": "switchblade"
+      },
+      "to": {
+        "type": "github",
+        "owner": "darkmatter",
+        "repo": "switchblade"
+      }
+    },
+    {
+      "exact": true,
+      "from": {
+        "type": "indirect",
+        "id": "titan"
+      },
+      "to": {
+        "type": "github",
+        "owner": "darkmatter",
+        "repo": "titan"
+      }
+    },
+    {
+      "exact": true,
+      "from": {
+        "type": "indirect",
+        "id": "volt"
+      },
+      "to": {
+        "type": "github",
+        "owner": "darkmatter",
+        "repo": "volt"
+      }
+    }
+  ]
+}
